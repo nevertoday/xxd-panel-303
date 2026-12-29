@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 303｜Geometric Sign: keeps the photo and abstracts its subject into one small modernist geometric symbol that could stand alone as the mark of an art institution or cultural brand — circles, rectangles, triangles and irregular flat blocks, strong silhouette and negative-space relationships, a limited palette of one main colour, one support colour and one accent taken from the photo, extreme whitespace and an optional minimal English title, number or note in a narrow modern editorial type. No gradients, 3D or realistic detail. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-303 or asks for a geometric abstract logo mark, modernist symbol or editorial brand mark from a photo.",
+  "skill_description": "XXD Panel 303｜Flat Geometric Blocks · Negative-Space Cutout · Brand Card: keeps the photo and abstracts its subject into one small modernist geometric symbol that could stand alone as the mark of an art institution or cultural brand — circles, rectangles, triangles and irregular flat blocks, strong silhouette and negative-space relationships, a limited palette of one main colour, one support colour and one accent taken from the photo, extreme whitespace and an optional minimal English title, number or note in a narrow modern editorial type. No gradients, 3D or realistic detail. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-303 or asks for a geometric abstract logo mark, modernist symbol or editorial brand mark from a photo. Formerly Geometric Sign.",
   "short_description": "平涂几何块·负形切割·品牌名片：把照片主体抽成一枚用圆、方、三角和负形构成的现代主义标志",
   "zh-CN": {
     "name": "平涂几何块·负形切割·品牌名片",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Geometric Sign",
+    "name": "Flat Geometric Blocks · Negative-Space Cutout · Brand Card",
+    "old_name": "Geometric Sign",
+    "open": "The original photo's shadows and stray details fall away, leaving just a few flat geometric shapes on plain paper. Fine white gaps separate the shapes, like a logo distilled from the object itself.",
+    "points": [
+      {
+        "title": "Still recognisable in blue",
+        "text": "In the calliper image, with “MEASURE” beneath it, the white calliper picks up the blue of the cloth. Its body is reduced to flat blue shapes, with the numbers left out. The jaws at the left and the white line markings on the scale remain, so you can still recognise it as a vernier calliper.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "A band of colour catches the curling iron",
+        "text": "In the curling image, the original photo shows the person from behind, while the finished image cuts a dark, right-facing profile into the right side. A brown band winds around the curling iron, then slips off its barrel and into the wavy hair. The iron and the person's head don't feel like two pieces forced together; the curling motion carries on into the hair.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "Break an object into flat colour blocks, leaving narrow gaps of the background between them. This use of negative space keeps the parts distinct without outlines. It works for a pour-over kettle, too: leave a white gap between the body and the narrow spout, and the shape stays crisp.",
+    "trick_prompt": "Minimal flat logo, subject reduced to geometric blocks of flat colour in a limited palette, even white gaps between blocks as negative-space cutouts, centred on plain paper, with a title in a narrow typeface.",
+    "when": "Still-life photos with crisp outlines: a calliper, a wooden bowl, or a pair of high heels.",
     "tagline": "Keeps your photo and abstracts the subject into one geometric mark that still works without the picture.",
     "look": "The photo stays as it is. The design does not draw the object itself; it keeps one outline, one structure, one direction of movement or one proportion, built from circles, rectangles, triangles and irregular flat shapes whose positive and negative forms lock together. Colours come from the photo and are split into one main colour, one support colour and a single accent, bright but few, with no gradients or 3D. The symbol is small, centred or slightly off-centre, in a field of empty space, like an institution's mark shown in an art book. A minimal English title, number or tiny note can be added in a narrow modern typeface.",
     "traits": ["Geometric abstraction", "Strong silhouette", "Negative space", "Editorial branding", "Limited palette"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "幾何学シンボル",
-    "tagline": "写真はそのままに、主役を写真がなくても成り立つ幾何学的なマークに抽象化します。",
+    "name": "幾何ブロックのベタ塗り・余白の切り抜き・ブランドの名刺",
+    "old_name": "幾何学シンボル",
+    "open": "元の写真にあった光と影、細かなものはすっと引いて、無地の紙にはベタ塗りの幾何形がいくつか残ります。形のあいだに細い白いすき間をつくると、実物からロゴをひとつ抜き出したようです。",
+    "points": [
+      {
+        "title": "青いブロックでも見分けられる",
+        "text": "「MEASURE」と書かれたノギスの絵です。白いノギスに青い布の色を取り入れ、本体を青い平らなブロックにしています。数字は描いていませんが、左端の測定爪と白い目盛り線は残してあるので、ノギスだとちゃんとわかります。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "カールアイロンを受け止める1本の帯",
+        "text": "巻き髪の元の写真では、人物の後ろ姿が写っています。けれど完成した絵では、右側に濃い色の横顔が切り出されています。カールアイロンに巻きついた茶色の帯が、アイロンの本体からすべり出て、波打つ髪へつながります。アイロンと頭が無理に貼り合わせた2つの形に見えず、髪を巻く動きまで自然に続いています。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "ものをベタ塗りの色面に分け、面と面のあいだに地の色の細いすき間を残します。この余白の切り抜きなら、輪郭線がなくても各パーツを見分けられます。細口のドリップポットを描くときも使えます。本体と細い注ぎ口のあいだに白いすき間を1本残せば、すっきりまとまります。",
+    "trick_prompt": "ミニマルな平面ロゴ、主役を限られた色数のベタ塗りの幾何形にまとめる、形と形のあいだに均一な白いすき間を設けた余白の切り抜き、無地の紙の中央に配置、細身のタイトルを添える。",
+    "when": "輪郭がすっきりした静物写真。ノギス、木のボウル、ハイヒール1足など。",
+    "tagline": "元の写真を残し、主役を写真から切り離しても成り立つ幾何学的なマークに抽象化します。",
     "look": "写真はそのまま残し、デザイン側は対象そのものを描かず、ひとつの輪郭、構造、動きの向き、あるいは比率だけを取り出します。円、長方形、三角形、不規則な平面を組み合わせ、図と地がかみ合うように構成します。色は写真から取り、メイン、サブ、差し色ひとつに分け、鮮やかでも数は少なく、グラデーションや立体感はありません。シンボルは小さく中央かやや外して置き、周りは大きな余白で、作品集に載った機関のロゴのように見えます。ごく短い英語のタイトル、番号、小さな注記を細身のモダンな書体で添えることがあります。",
-    "traits": ["幾何学的抽象", "強い輪郭", "ネガティブスペース", "エディトリアルなブランド", "限られた色数"],
+    "traits": ["幾何学的な抽象", "強いシルエット", "ネガティブスペース", "エディトリアルブランディング", "色数を絞った配色"],
     "good": [
       "形や構造がはっきりした主役：塔、アーチ橋、立っている鳥、デスクランプ",
       "向きのはっきりした動き：飛び込み、走る人、風になびく旗、曲がる階段",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "기하 심벌",
-    "tagline": "원래 사진은 그대로 두고, 주인공을 사진 없이도 성립하는 기하학 마크로 추상화합니다.",
+    "name": "평면 기하 색면 · 네거티브 스페이스 컷아웃 · 브랜드 카드",
+    "old_name": "기하 심벌",
+    "open": "원본 사진의 빛과 그림자, 잡동사니는 말끔히 걷어내고 맨 종이 위에는 평면 채색한 기하학적 형태 몇 개만 남겼어요. 블록 사이의 가느다란 흰 틈이 실물을 로고처럼 보이게 해요.",
+    "points": [
+      {
+        "title": "파란 블록으로 단순화해도 알아봐요",
+        "text": "'MEASURE'가 인쇄된 캘리퍼스 그림이에요. 흰 자에 파란 천의 색을 입혀 자 몸통을 파란 평면 블록으로 단순화하고 숫자는 그리지 않았어요. 그래도 왼쪽의 집게 부분과 흰 눈금선이 남아 있어 버니어 캘리퍼스인 걸 알아볼 수 있어요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "고데기에서 머리카락으로 이어지는 띠",
+        "text": "머리를 마는 그림의 원본 사진은 뒷모습이에요. 완성된 그림은 오른쪽에 짙은 색 옆얼굴을 오려 냈어요. 고데기에 감긴 갈색 띠가 고데기 몸통에서 빠져나와 물결치는 머리카락으로 이어져요. 고데기와 머리가 억지로 붙인 두 조각처럼 보이지 않고, 머리를 마는 동작도 그 흐름을 따라 살아나요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "물체를 평면 채색한 색면으로 나누고, 면 사이에 바탕색의 가느다란 틈을 남겨요. 이런 네거티브 스페이스 컷아웃은 외곽선을 그리지 않아도 부품을 또렷하게 나눠 줘요. 핸드드립 주전자를 그릴 때도 쓸 수 있어요. 주전자 몸통과 가느다란 주둥이 사이에 흰 틈을 두면 깔끔해요.",
+    "trick_prompt": "미니멀한 평면 로고, 주인공을 제한된 색으로 평면 채색한 기하학 블록으로 단순화, 블록 사이에 균일한 흰 틈을 둔 네거티브 스페이스 컷아웃, 맨 종이 중앙에 배치, 가느다란 제목",
+    "when": "윤곽이 또렷한 정물 사진: 캘리퍼스 하나, 나무 그릇 하나, 또는 하이힐 한 켤레.",
+    "tagline": "원본 사진은 그대로 두고, 주인공을 사진과 분리돼도 독립적으로 성립하는 기하학적 표식 하나로 추상화해요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 대상을 그대로 그리지 않고 윤곽 하나, 구조 하나, 움직임의 방향 하나, 혹은 비율 하나만 남깁니다. 원, 사각형, 삼각형, 불규칙한 평면 조각으로 만들며 양형과 음형이 서로 맞물립니다. 색은 사진에서 가져와 주색, 보조색, 포인트 한 곳으로 나누고, 선명하지만 가짓수는 적으며 그라데이션이나 입체감은 없습니다. 심벌은 작게 가운데나 살짝 비켜 두고 둘레는 넓게 비워, 작품집에 실린 기관 로고처럼 보입니다. 아주 짧은 영어 제목이나 번호, 작은 주석을 가늘고 현대적인 서체로 곁들일 수 있습니다.",
-    "traits": ["기하 추상", "강한 윤곽", "음형 공간", "에디토리얼 브랜딩", "제한된 색"],
+    "traits": ["기하학적 추상", "뚜렷한 실루엣", "네거티브 스페이스", "에디토리얼 브랜딩", "제한된 색 팔레트"],
     "good": [
       "형태나 구조가 분명한 주인공: 탑, 아치형 다리, 서 있는 새, 탁상 램프",
       "방향이 분명한 동작: 다이빙, 달리는 사람, 바람에 날리는 깃발, 휘어진 계단",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رمز هندسي",
-    "tagline": "يحتفظ بصورتك ويجرّد عنصرها في علامة هندسية تقف بذاتها حتى من دون الصورة.",
+    "name": "أشكال هندسية مسطحة · قصّ المساحة السلبية · بطاقة علامة تجارية",
+    "old_name": "رمز هندسي",
+    "open": "اختفى الضوء والظلّ والفوضى من الصورة الأصلية، ولم يبقَ على الورق البسيط سوى بضعة أشكال هندسية مسطحة. تفصل بين الكتل شقوق بيضاء رفيعة، فتبدو كأنها تصنع من الشيء الحقيقي علامة.",
+    "points": [
+      {
+        "title": "تبقى معروفة حتى بعد اختزالها إلى كتلة زرقاء",
+        "text": "في صورة القدمة ذات العنوان «MEASURE»، استعارت المسطرة البيضاء لون القماش الأزرق. اختُزل جسمها إلى كتلة زرقاء مسطحة، وحُذفت الأرقام. لكن فكي القياس عند الطرف الأيسر وعلامات التدريج البيضاء بقيت كلها، فظلّ واضحاً أنها قدمة ذات ورنية.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "شريط لوني واحد يصل المكواة بالشعر",
+        "text": "في صورة تجعيد الشعر، تُظهر الصورة الأصلية الشخص من الخلف، لكن الصورة النهائية تُظهر في جهتها اليمنى وجهاً جانبياً داكناً. يلتف شريط بني حول مكواة التجعيد، ثم ينساب من جسمها إلى الشعر المتموّج. لا تبدو المكواة والرأس كتلتين ملصقتين، كما أن اتجاه الشريط ينسجم مع حركة تجعيد الشعر.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "اختزل الجسم إلى كتل لونية هندسية مسطحة، واترك بين الكتل شقوقاً رفيعة بلون الخلفية. يوضح قصّ المساحة السلبية الأجزاء من دون رسم حدود حولها. وينجح ذلك أيضاً مع إبريق تحضير القهوة بالتقطير: اترك شقاً أبيض بين جسم الإبريق وفوّهته الرفيعة، وسيبقى شكله واضحاً.",
+    "trick_prompt": "علامة مسطحة شديدة البساطة، العنصر الرئيسي مختزل إلى كتل هندسية مسطحة بألوان محدودة، شقوق بيضاء متساوية بين الكتل لقصّ المساحة السلبية، في الوسط على ورق بسيط، مع عنوان صغير بخط رفيع.",
+    "when": "صور طبيعة صامتة ذات حدود واضحة: قدمة، أو وعاء خشبي، أو حذاء بكعب عالٍ.",
+    "tagline": "يحوّل العنصر الرئيسي إلى علامة هندسية مستقلة، مع الحفاظ على الصورة الأصلية.",
     "look": "تبقى الصورة كما هي، ولا يرسم التصميم الشيء نفسه، بل يحتفظ بخط خارجي واحد أو بنية واحدة أو اتجاه حركة أو نسبة، ويبنيها من دوائر ومستطيلات ومثلثات ومساحات مسطحة غير منتظمة يتداخل فيها الشكل والفراغ. تُؤخذ الألوان من الصورة وتُقسم إلى لون رئيسي ولون مساند ولمسة واحدة بارزة، زاهية لكنها قليلة، بلا تدرّج ولا مجسّمات. الرمز صغير في الوسط أو مائل عنه قليلاً، تحيط به مساحة فارغة واسعة، كشعار مؤسسة معروض في كتاب فني. يمكن إضافة عنوان إنجليزي قصير جداً أو رقم أو ملاحظة صغيرة بخط حديث نحيل.",
-    "traits": ["تجريد هندسي", "خط خارجي قوي", "مساحة سالبة", "هوية تحريرية", "ألوان محدودة"],
+    "traits": ["تجريد هندسي", "محيط قوي", "مساحة سلبية", "هوية بصرية تحريرية", "لوحة ألوان محدودة"],
     "good": [
       "عناصر ذات شكل أو بنية واضحة: برج، جسر مقوّس، طائر واقف، مصباح مكتب",
       "حركات واضحة الاتجاه: قفزة في الماء، عدّاء، علم في الريح، درج ملتفّ",

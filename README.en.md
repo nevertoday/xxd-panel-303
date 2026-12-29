@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 303｜Geometric Sign
+# XXD Panel 303｜Flat Geometric Blocks · Negative-Space Cutout · Brand Card
 
 **Keeps your photo and abstracts the subject into one geometric mark that still works without the picture.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The original photo's shadows and stray details fall away, leaving just a few flat geometric shapes on plain paper. Fine white gaps separate the shapes, like a logo distilled from the object itself.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Still recognisable in blue"><br><strong>Still recognisable in blue</strong><br>In the calliper image, with “MEASURE” beneath it, the white calliper picks up the blue of the cloth. Its body is reduced to flat blue shapes, with the numbers left out. The jaws at the left and the white line markings on the scale remain, so you can still recognise it as a vernier calliper.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="A band of colour catches the curling iron"><br><strong>A band of colour catches the curling iron</strong><br>In the curling image, the original photo shows the person from behind, while the finished image cuts a dark, right-facing profile into the right side. A brown band winds around the curling iron, then slips off its barrel and into the wavy hair. The iron and the person's head don't feel like two pieces forced together; the curling motion carries on into the hair.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Break an object into flat colour blocks, leaving narrow gaps of the background between them. This use of negative space keeps the parts distinct without outlines. It works for a pour-over kettle, too: leave a white gap between the body and the narrow spout, and the shape stays crisp.
+
+Copy this line:
+
+> Minimal flat logo, subject reduced to geometric blocks of flat colour in a limited palette, even white gaps between blocks as negative-space cutouts, centred on plain paper, with a title in a narrow typeface.
+
+**When to use it:** Still-life photos with crisp outlines: a calliper, a wooden bowl, or a pair of high heels.
+
+**Formerly:** Geometric Sign<br>**Keywords:** Geometric abstraction · Strong silhouette · Negative space · Editorial branding · Limited palette
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 303 prompt.
 
-- **What it looks like:** The photo stays as it is. The design does not draw the object itself; it keeps one outline, one structure, one direction of movement or one proportion, built from circles, rectangles, triangles and irregular flat shapes whose positive and negative forms lock together. Colours come from the photo and are split into one main colour, one support colour and a single accent, bright but few, with no gradients or 3D. The symbol is small, centred or slightly off-centre, in a field of empty space, like an institution's mark shown in an art book. A minimal English title, number or tiny note can be added in a narrow modern typeface.
-- **Keywords:** Geometric abstraction · Strong silhouette · Negative space · Editorial branding · Limited palette
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
